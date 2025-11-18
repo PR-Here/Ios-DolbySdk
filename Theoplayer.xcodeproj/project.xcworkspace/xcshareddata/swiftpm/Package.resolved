@@ -1,0 +1,15 @@
+{
+  "originHash" : "04e678da1b6efe0033cd876b806fa408784266b2cf7f35d5c5df916a7b2dd086",
+  "pins" : [
+    {
+      "identity" : "theoplayer-sdk-apple",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/THEOplayer/theoplayer-sdk-apple",
+      "state" : {
+        "revision" : "da794b6561fdc60fe314f9c25986dde6aeab51ba",
+        "version" : "8.14.0"
+      }
+    }
+  ],
+  "version" : 3
+}
